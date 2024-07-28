@@ -61,3 +61,9 @@ Para la selección de puertos del objetivo se recomienda usar Nmap con el comand
 ## 5. Objetivos de practica
 
 164.132.206.237 en los puertos 3389,5085,8000,8080,8081,9600,9700,30120,40127
+
+
+
+## 6. Descargas
+Instalador(un zip autoextraible): https://github.com/ElMendaSkeler/LOIC2/blob/main/LOIC%202%20Instalador.exe
+Archivos:
