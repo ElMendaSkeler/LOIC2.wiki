@@ -11,7 +11,7 @@ Por ElMendaXD
 
 
 
-## 1. LOIC (Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
+## 1. LOIC ### (Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
 
 Low Orbit Ion Cannon (abreviado LOIC) es una aplicación diseñada para realizar un ataque de denegación de servicio durante el proyecto Chanology, desarrollada por «praetox» usando el lenguaje de programación C# (Existe también un fork en C++ y Qt llamado LOIQ).
 
