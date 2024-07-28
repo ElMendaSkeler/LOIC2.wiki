@@ -11,11 +11,14 @@ Por ElMendaXD
 
 
 
-## 1. LOIC ### (Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
+## 1. LOIC
 
 Low Orbit Ion Cannon (abreviado LOIC) es una aplicación diseñada para realizar un ataque de denegación de servicio durante el proyecto Chanology, desarrollada por «praetox» usando el lenguaje de programación C# (Existe también un fork en C++ y Qt llamado LOIQ).
 
 La aplicación realiza un ataque de denegación de servicio al objetivo enviando una gran cantidad de paquetes TCP, paquetes UDP o peticiones HTTP con objeto de determinar cuál es la cantidad de peticiones por segundo que puede resolver la red objetivo antes de dejar de funcionar.
+
+(Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
+
 
 
 
@@ -36,6 +39,7 @@ LOIC 2 permite la asignación de objetivos deferentes a diferentes terminales, p
 
 
 
+
 ## 3. Uso de LOIC 2
 
 El paquete de distribución cuenta con archivos .exe para maquinas Windows y con archivos .jar para su uso en cualquier sistema operativo que cuente con java, tanto para los servidores como para el cliente.
@@ -52,9 +56,11 @@ Para la selección de puertos del objetivo se recomienda usar Nmap con el comand
 
 
 
+
 ## 4. Dependencias
 
 Únicamente es necesario contar con JDK 22, puede obtenerlo en https://www.oracle.com/es/java/technologies/downloads/
+
 
 
 
@@ -64,6 +70,8 @@ Para la selección de puertos del objetivo se recomienda usar Nmap con el comand
 
 
 
+
 ## 6. Descargas
 Instalador(un zip autoextraible): https://github.com/ElMendaSkeler/LOIC2/blob/main/LOIC%202%20Instalador.exe
+
 Archivos: https://github.com/ElMendaSkeler/LOIC2/tree/main/LOIC%202
