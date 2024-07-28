@@ -66,4 +66,4 @@ Para la selección de puertos del objetivo se recomienda usar Nmap con el comand
 
 ## 6. Descargas
 Instalador(un zip autoextraible): https://github.com/ElMendaSkeler/LOIC2/blob/main/LOIC%202%20Instalador.exe
-Archivos:
+Archivos: https://github.com/ElMendaSkeler/LOIC2/tree/main/LOIC%202
