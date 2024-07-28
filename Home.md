@@ -1,21 +1,17 @@
-██╗       ██████╗  ██╗ 	 ██████╗ 	   ██████╗ 
-██║      ██╔═══██╗ ██║	██╔════╝ 	   ╚════██╗
-██║      ██║   ██║ ██║	██║       	    █████╔╝
-██║      ██║   ██║ ██║	██║       	   ██╔═══╝ 
-███████╗ ╚██████╔╝ ██║	╚██████╗ 	   ███████╗
-╚══════╝  ╚═════╝  ╚═╝ 	 ╚═════╝ 	   ╚══════╝		Por ElMendaXD
+# LOIC 2
+Por ElMendaXD
 
-INDEX
+## INDEX
 1. LOIC
 2. LOIC 2
 3. Uso de LOIC 2
 4. Dependencias
 5. Objetivos de practica
-==============================================================================================
 
 
 
-1. LOIC (Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
+
+## 1. LOIC (Fuente https://es.wikipedia.org/wiki/Low_Orbit_Ion_Cannon)
 
 Low Orbit Ion Cannon (abreviado LOIC) es una aplicación diseñada para realizar un ataque de denegación de servicio durante el proyecto Chanology, desarrollada por «praetox» usando el lenguaje de programación C# (Existe también un fork en C++ y Qt llamado LOIQ).
 
@@ -23,7 +19,7 @@ La aplicación realiza un ataque de denegación de servicio al objetivo enviando
 
 
 
-2. LOIC 2
+## 2. LOIC 2
 
 Como su nombre indica, LOIC 2 (Low Orbital Ion Canon 2) consiste en una mejora sustancial de su sucesor, centrándose exclusivamente en la masificación mediante paquetes UDP, maximizando así su eficiencia.
 
@@ -40,7 +36,7 @@ LOIC 2 permite la asignación de objetivos deferentes a diferentes terminales, p
 
 
 
-3. Uso de LOIC 2
+## 3. Uso de LOIC 2
 
 El paquete de distribución cuenta con archivos .exe para maquinas Windows y con archivos .jar para su uso en cualquier sistema operativo que cuente con java, tanto para los servidores como para el cliente.
 
@@ -56,12 +52,12 @@ Para la selección de puertos del objetivo se recomienda usar Nmap con el comand
 
 
 
-4. Dependencias
+## 4. Dependencias
 
 Únicamente es necesario contar con JDK 22, puede obtenerlo en https://www.oracle.com/es/java/technologies/downloads/
 
 
 
-5. Objetivos de practica
+## 5. Objetivos de practica
 
 164.132.206.237 en los puertos 3389,5085,8000,8080,8081,9600,9700,30120,40127
