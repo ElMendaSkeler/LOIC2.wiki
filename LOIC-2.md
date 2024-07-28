@@ -1,6 +1,3 @@
-# LOIC 2
-Por ElMendaXD
-
 ## INDEX
 1. LOIC
 2. LOIC 2
